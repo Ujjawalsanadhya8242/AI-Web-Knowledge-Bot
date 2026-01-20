@@ -1,0 +1,32 @@
+Setup Instructions
+1️nstall Dependencies
+pip install -r requirements.txt
+playwright install
+
+2️Crawl a Website
+python final_crawler.py
+
+
+This generates:
+output.txt
+visited_urls.json
+
+3. Convert the output.txt into output.pdf
+python3 run pdf_conversion
+
+converts the output.txt into output.pdf and placed it in correct directory.
+
+
+4. Build Vector Database
+python3 indexing.py
+Indexes PDFs into FAISS.
+
+5. Run the Chatbot
+streamlit run gemini_bot.py
+
+Environment Variables
+Create a .env file:
+GOOGLE_API_KEY=your_api_key_here
+
+
+(If using Ollama, no API key required.)

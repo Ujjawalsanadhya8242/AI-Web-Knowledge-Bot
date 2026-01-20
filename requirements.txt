@@ -1,0 +1,13 @@
+nltk
+numpy
+tensorflow
+keras
+scikit-learn
+pandas
+google-generativeai
+chatterbot
+chatterbot-corpus
+fpdf2
+#playwright install
+fake_useragent
+reportlab<=3.6.1
